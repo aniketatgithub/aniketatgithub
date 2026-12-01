@@ -3,12 +3,28 @@
 Production Engineer at Meta — I work on infrastructure that stays up at scale, and I contribute to the open-source projects I rely on every day.
 
 [![Production Engineer @ Meta](https://img.shields.io/badge/Production_Engineer-%40Meta-0866FF?logo=meta&logoColor=white)](#)
-[![Merged upstream PRs](https://img.shields.io/badge/Merged_upstream_PRs-8-brightgreen)](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged)
+[![Merged upstream PRs](https://img.shields.io/badge/Merged_upstream_PRs-23-brightgreen)](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged)
 [![Focus](https://img.shields.io/badge/Focus-Backend_%7C_Distributed_Systems_%7C_Swift-555555)](#)
 
 ### Open source
 
-Active contributor across the CNCF and Swift ecosystems: Prometheus, Helm, etcd, Argo CD, Moby, CoreDNS, Flux, Tailscale, Thanos, and the Swift toolchain. Real bug fixes in real codebases — [see my PRs](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub).
+23 merged PRs, mostly real bug fixes in codebases I use. Currently concentrating on the Swift org and Argo CD.
+
+**Swift org (11 merged)** — swift-collections (6), swift-cmark (2), swift-foundation, swift-async-algorithms, swift-markdown
+- swift-collections — SortedSet generalization, UniqueArray append, Deque prepend from throwing sources, BitSet overflow, BigString UTF16 comparison
+- swift-foundation — the first foundation merge landed Nov 30
+- swift-cmark, swift-markdown — source positions, table alignment
+
+**Infrastructure (11 merged)** — celery (2), dify (2), tailscale (2), nats-server, rclone, crossplane, woodpecker, supabase/storage
+- celery — MongoDB backend first-SUCCESS fix, backend timeout accounting
+- dify — Knowledge API key and starred-app permission fixes
+- tailscale — UPnP portmapper, ParseDuration validation
+- nats-server — auth callout rejection reporting
+- rclone — hasher cache fix
+- crossplane — package revision enqueue for runtime ImageConfigs
+- supabase/storage — S3 BucketAlreadyOwnedByYou handling
+
+Also deep in review on Argo CD (3 open PRs, one approved and awaiting merge) and across Prometheus, etcd, Helm, and SwiftPM. [See all my PRs](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub).
 
 ### Featured project
 
