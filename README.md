@@ -1,50 +1,23 @@
-# Hi, I'm Aniket 👋
+# Aniket
 
-Production Engineer at Meta — I work on infrastructure that stays up at scale, and I contribute to the open-source projects I rely on every day.
+Production Engineer at Meta, based in Sunnyvale. I work on backend and distributed systems, mostly change safety: smaller blast radius, clearer rollback paths, and fewer surprises for whoever is on call.
 
-[![Production Engineer @ Meta](https://img.shields.io/badge/Production_Engineer-%40Meta-0866FF?logo=meta&logoColor=white)](#)
-[![Merged upstream PRs](https://img.shields.io/badge/Merged_upstream_PRs-26-brightgreen)](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged)
-[![Focus](https://img.shields.io/badge/Focus-Backend_%7C_Distributed_Systems_%7C_Swift-555555)](#)
+## Projects
 
-### Open source
+- **[oncall-skills](https://github.com/aniketatgithub/oncall-skills)** — production-engineering judgment for AI coding agents. Change-safety checks, alert triage, rollback calls, and postmortems as executable checks with published evals, plus the `ONCALL.md` convention.
+- **[prom-mcp](https://github.com/aniketatgithub/prom-mcp)** — an MCP server that lets AI agents query Prometheus, explain firing alerts with the rule that fired them, and discover what series exist before querying. Single Go binary, listed on the official MCP Registry.
 
-26 merged PRs, mostly real bug fixes in codebases I use. Currently concentrating on the Swift org and Argo CD.
+## Open source
 
-**Swift org (11 merged)** — swift-collections (6), swift-cmark (2), swift-foundation, swift-async-algorithms, swift-markdown
-- swift-collections — SortedSet generalization, UniqueArray append, Deque prepend from throwing sources, BitSet overflow, BigString UTF16 comparison
-- swift-foundation — the first foundation merge landed Nov 30
-- swift-cmark, swift-markdown — source positions, table alignment
+[26 merged upstream PRs](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged), mostly bug fixes in systems I use:
 
-**Infrastructure (12 merged)** — celery (3), dify (2), tailscale (2), nats-server, rclone, crossplane, woodpecker, supabase/storage
-- celery — MongoDB backend first-SUCCESS fix, backend timeout accounting, worker shutdown-once fix
-- dify — Knowledge API key and starred-app permission fixes
-- tailscale — UPnP portmapper, ParseDuration validation
-- nats-server — auth callout rejection reporting
-- rclone — hasher cache fix
-- crossplane — package revision enqueue for runtime ImageConfigs
-- supabase/storage — S3 BucketAlreadyOwnedByYou handling
+- **Swift org (11)** — [swift-collections](https://github.com/apple/swift-collections/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged), swift-foundation, swift-async-algorithms, swift-cmark, swift-markdown. Data-structure correctness: SortedSet, Deque, BitSet, BigString.
+- **Infrastructure (15)** — [Argo CD](https://github.com/argoproj/argo-cd/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged), [celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged), [Tailscale](https://github.com/tailscale/tailscale/pulls?q=is%3Apr+author%3Aaniketatgithub+is%3Amerged), dapr, dify, nats-server, rclone, crossplane, supabase/storage, woodpecker. Task queues, networking, deployment, storage.
 
-**Argo CD + dapr (2 merged)** — first Argo CD merge Dec 8 (progressive sync admission), dapr actors fix Dec 10
+Currently focused on the Swift org and Argo CD.
 
-Also deep in review on Argo CD (1 merged, 2 open) and across Prometheus, etcd, Helm, and SwiftPM. [See all my PRs](https://github.com/pulls?q=is%3Apr+author%3Aaniketatgithub).
+## Tools
 
-### Featured project
+Go, Python, Swift · Kubernetes, Prometheus, Linux
 
-**[prom-mcp](https://github.com/aniketatgithub/prom-mcp)** — an MCP server that gives AI agents production-grade eyes on Prometheus: PromQL queries, alert explanations joined with the rule that fired them, and series discovery so agents check what exists before querying. Single Go binary, on the official MCP Registry.
-
-### I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=go,kubernetes,docker,prometheus,python,swift,linux,git" alt="Go, Kubernetes, Docker, Prometheus, Python, Swift, Linux, Git" />
-</p>
-
-### Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=aniketatgithub&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketatgithub&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-### Find me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniket-tikariha/)
+[LinkedIn](https://www.linkedin.com/in/aniket-tikariha/)
