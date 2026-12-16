@@ -5,6 +5,10 @@ Production Engineer at Meta, based in Sunnyvale. I work on backend and distribut
 ## Projects
 
 - **[oncall-skills](https://github.com/aniketatgithub/oncall-skills)** — production-engineering judgment for AI coding agents. Change-safety checks, alert triage, rollback calls, and postmortems as executable checks with published evals, plus the `ONCALL.md` convention.
+- **[compactionguard](https://github.com/aniketatgithub/compactionguard)** — never lose a constraint to context compaction. Preserve/reinject/audit loop for coding-agent sessions, host-agnostic.
+- **[camelguard](https://github.com/aniketatgithub/camelguard)** — CaMeL-style capability runtime for MCP agents: plan-then-execute with provenance tags so untrusted tool output cannot steer control flow.
+- **[shardeval](https://github.com/aniketatgithub/shardeval)** — shard your own evals and measure the FULL vs SHARDED accuracy drop, with a CI gate. Implementation of Lost in Multi-Turn Conversation (ICLR 2026 Outstanding).
+- **[conformal-gate](https://github.com/aniketatgithub/conformal-gate)** — split-conformal emit/abstain gate for LLM outputs, with drift checks and CI exit codes.
 - **[prom-mcp](https://github.com/aniketatgithub/prom-mcp)** — an MCP server that lets AI agents query Prometheus, explain firing alerts with the rule that fired them, and discover what series exist before querying. Single Go binary, listed on the official MCP Registry.
 
 ## Open source
