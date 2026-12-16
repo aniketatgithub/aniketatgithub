@@ -24,4 +24,4 @@ Currently focused on the Swift org and Argo CD.
 
 Go, Python, Swift · Kubernetes, Prometheus, Linux
 
-[LinkedIn](https://www.linkedin.com/in/aniket-tikariha/)
+[LinkedIn](https://www.linkedin.com/in/aniket-tikariha/) · [X](https://x.com/Aniket_exe)
