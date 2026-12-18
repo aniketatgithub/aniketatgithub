@@ -5,6 +5,7 @@ Production Engineer at Meta, based in Sunnyvale. I work on backend and distribut
 ## Projects
 
 - **[oncall-skills](https://github.com/aniketatgithub/oncall-skills)** — production-engineering judgment for AI coding agents. Change-safety checks, alert triage, rollback calls, and postmortems as executable checks with published evals, plus the `ONCALL.md` convention.
+- **[txguard](https://github.com/aniketatgithub/txguard)**: transactional containment for AI agents. Deterministic tool firewall (lethal-trifecta block, tool-description pinning, secret-egress scan), dry-run diffs, snapshot rollback verified by hash, budget kill-switch.
 - **[IDORacle](https://github.com/aniketatgithub/idoracle)**: canary-confirmed BOLA/IDOR hunter for your own API. Stateful OpenAPI sequences, cross-user replay, 2-request repros, CI gate.
 - **[compactionguard](https://github.com/aniketatgithub/compactionguard)** — never lose a constraint to context compaction. Preserve/reinject/audit loop for coding-agent sessions, host-agnostic.
 - **[camelguard](https://github.com/aniketatgithub/camelguard)** — CaMeL-style capability runtime for MCP agents: plan-then-execute with provenance tags so untrusted tool output cannot steer control flow.
