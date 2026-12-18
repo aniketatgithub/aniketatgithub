@@ -11,8 +11,6 @@ Production Engineer at Meta, based in Sunnyvale. I work on backend and distribut
 - **[camelguard](https://github.com/aniketatgithub/camelguard)** — CaMeL-style capability runtime for MCP agents: plan-then-execute with provenance tags so untrusted tool output cannot steer control flow.
 - **[shardeval](https://github.com/aniketatgithub/shardeval)** — shard your own evals and measure the FULL vs SHARDED accuracy drop, with a CI gate. Implementation of Lost in Multi-Turn Conversation (ICLR 2026 Outstanding).
 - **[conformal-gate](https://github.com/aniketatgithub/conformal-gate)** — split-conformal emit/abstain gate for LLM outputs, with drift checks and CI exit codes.
-- **[prom-mcp](https://github.com/aniketatgithub/prom-mcp)** — an MCP server that lets AI agents query Prometheus, explain firing alerts with the rule that fired them, and discover what series exist before querying. Single Go binary, listed on the official MCP Registry.
-- **[Undermere](https://github.com/aniketatgithub/undermere)** — a 2D sandbox game in Rust: procedural worlds, dig and build, flowing liquids, flood-fill lighting, deterministic sim core.
 - **[Duskswarm](https://github.com/aniketatgithub/duskswarm)** — a bullet-heaven survival game in Rust: 100,000 enemies at under 4ms per sim step, auto-weapons and level-up drafts.
 
 ## Open source
